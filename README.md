@@ -37,7 +37,7 @@ To spin up the entire infrastructure and services, run:
 
 Bash
 docker-compose up --build
-Access Points:
+Access Points: 
 
 User Registration API: POST http://localhost:8080/api/v1/users
 
